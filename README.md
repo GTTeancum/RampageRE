@@ -17,7 +17,7 @@ It has two halves, the same way as [WoodyRE](https://github.com/jjmhalew/WoodyRE
 
 ## Screenshots
 
-![Box art](docs/screenshots/box_art.png)
+![Full Original Xbox sleeve: back, spine and front](docs/screenshots/xbox-full-sleeve.png)
 
 The port running on a stock original Xbox at 1280x720
 ([RampageRE Xbox 0.8.0](https://github.com/GTTeancum/RampageRE/releases/tag/xbox-v0.8.0)); each picture is a frame
